@@ -1,12 +1,13 @@
 # Citation skills for Claude, Codex, Gemini and other agents
 
-Three skills that look citation figures up instead of guessing them. They read open data (OpenAlex, Crossref with Retraction Watch, Europe PMC, DataCite, Open Library, Semantic Scholar) through [Frontier's](https://frontierresearch.co) free tools. No key, no account.
+Four skills that look citation figures up instead of guessing them. They read open data (OpenAlex, Crossref with Retraction Watch, Europe PMC, DataCite, Open Library, Semantic Scholar) through [Frontier's](https://frontierresearch.co) free tools. No key, no account.
 
 | Skill | What it does | Ask, for example |
 | --- | --- | --- |
 | [citation-impact](skills/citation-impact/SKILL.md) | Compares a paper or a record with its field: FWCI, citation percentile, h-index percentile, citations by strangers | "Is an h-index of 14 good in machine learning?" |
 | [check-references](skills/check-references/SKILL.md) | Finds invented, wrong and retracted references in a list | "Check the references in this draft" |
 | [eb1a-niw-citation-evidence](skills/eb1a-niw-citation-evidence/SKILL.md) | Citation evidence for a US EB-1A, EB-1B, NIW or O-1A petition, with the Policy Manual word for word and what the 997 appeal decisions of 2026 say | "Draft the original contributions part of my EB-1A letter" |
+| [fellow-nomination](skills/fellow-nomination/SKILL.md) | Drafts a nomination for IEEE, AGU, AAAS or APS Fellow, or a letter to another society, from a colleague's papers, with the society's own rules and the 2027 deadline | "Help me nominate a colleague for IEEE Fellow" |
 
 ## Install
 
@@ -59,6 +60,6 @@ The names, ORCID iDs, DOIs and reference lists you ask about are sent to frontie
 - A reference that is not found is not always invented. The skill tells the agent to search once more before it says so.
 - The petition skill is information, not legal advice. Its figures come from appeals of denied petitions, so they show why petitions fail, not how often they succeed.
 
-The same checks as web pages: [a paper](https://frontierresearch.co/check?utm_source=citation-skills), [a researcher](https://frontierresearch.co/check/researcher?utm_source=citation-skills), [a reference list](https://frontierresearch.co/check/references?utm_source=citation-skills), [independent citations](https://frontierresearch.co/check/citations?utm_source=citation-skills). Letter templates for petitions: [founden-bot/eb1a-niw-petition-template](https://github.com/founden-bot/eb1a-niw-petition-template).
+The same checks as web pages: [a paper](https://frontierresearch.co/check?utm_source=citation-skills), [a researcher](https://frontierresearch.co/check/researcher?utm_source=citation-skills), [a reference list](https://frontierresearch.co/check/references?utm_source=citation-skills), [independent citations](https://frontierresearch.co/check/citations?utm_source=citation-skills), [a Fellow nomination](https://frontierresearch.co/fellow-nomination?utm_source=citation-skills). Letter templates for petitions: [founden-bot/eb1a-niw-petition-template](https://github.com/founden-bot/eb1a-niw-petition-template).
 
 Made by [Frontier](https://frontierresearch.co). [MIT](LICENSE). Found a mistake? Open an issue.
