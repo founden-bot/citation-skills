@@ -1,11 +1,11 @@
 {
   "name": "citation-skills",
-  "version": "1.0.0",
-  "description": "Citation impact, reference checking, and citation evidence for EB-1A and NIW petitions, from open data",
+  "version": "1.1.0",
+  "description": "Citation impact, reference checking, citation evidence for EB-1A and NIW petitions, and Fellow nominations (IEEE, AGU, AAAS, APS), from open data",
   "author": { "name": "Frontier", "url": "https://frontierresearch.co" },
   "homepage": "https://frontierresearch.co/assistants",
   "repository": "https://github.com/founden-bot/citation-skills",
   "license": "MIT",
-  "keywords": ["citations", "fwci", "h-index", "references", "retractions", "eb1a", "niw", "uscis"],
+  "keywords": ["citations", "fwci", "h-index", "references", "retractions", "eb1a", "niw", "uscis", "ieee-fellow", "fellow-nomination"],
   "mcpServers": { "frontier": { "type": "http", "url": "https://frontierresearch.co/api/mcp" } }
 }
