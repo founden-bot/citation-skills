@@ -48,3 +48,7 @@ Start with the count: how many were checked, how many are in order, how many nee
 When you add references to a text yourself, take each from a source you have opened in this session, and run this check before you hand the text over.
 
 The same check with the results on a page is free at [frontierresearch.co/check/references](https://frontierresearch.co/check/references?utm_source=citation-skills).
+
+For checking in-text citations against the reference list locally in the browser (uncited references, citations missing from the list, and year mismatches, without uploading the manuscript body): [frontierresearch.co/check/in-text-citations](https://frontierresearch.co/check/in-text-citations?utm_source=citation-skills).
+
+For correcting a reference list from scholarly records and formatting it in APA 7, Harvard, Vancouver, AMA, IEEE, MLA 9 or one of 10,000+ journal styles (Word, RIS and BibTeX export; 30 free, up to 500 for $9): [frontierresearch.co/format-references](https://frontierresearch.co/format-references?utm_source=citation-skills).
