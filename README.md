@@ -57,6 +57,7 @@ The names, ORCID iDs, DOIs and reference lists you ask about are sent to frontie
 ## Limits
 
 - Counts come from OpenAlex and are usually lower than Google Scholar's.
+- On 104 references checked by hand by researchers at GESIS, the reference check found 29 of 36 faulty ones on its first run and flagged 7 of 68 correct ones. [Every answer, and a second test](benchmarks).
 - A reference that is not found is not always invented. The skill tells the agent to search once more before it says so.
 - The petition skill is information, not legal advice. Its figures come from appeals of denied petitions, so they show why petitions fail, not how often they succeed.
 
