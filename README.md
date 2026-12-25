@@ -1,6 +1,6 @@
 # Citation skills for Claude, Codex, Gemini and other agents
 
-Four skills that look citation figures up instead of guessing them. They read open data (OpenAlex, Crossref with Retraction Watch, Europe PMC, DataCite, Open Library, Semantic Scholar) through [Frontier's](https://frontierresearch.co) free tools. No key, no account.
+Five skills that look citation and expert-witness figures up instead of guessing them. They read open data (OpenAlex, Crossref with Retraction Watch, Europe PMC, DataCite, Open Library, Semantic Scholar) through [Frontier's](https://frontierresearch.co) free tools. No key, no account.
 
 | Skill | What it does | Ask, for example |
 | --- | --- | --- |
@@ -8,6 +8,7 @@ Four skills that look citation figures up instead of guessing them. They read op
 | [check-references](skills/check-references/SKILL.md) | Finds invented, wrong and retracted references in a list or a .bib file | "Check my references.bib before I submit" |
 | [eb1a-niw-citation-evidence](skills/eb1a-niw-citation-evidence/SKILL.md) | Citation evidence for a US EB-1A, EB-1B, NIW or O-1A petition, with the Policy Manual word for word and what the 997 appeal decisions of 2026 say | "Draft the original contributions part of my EB-1A letter" |
 | [fellow-nomination](skills/fellow-nomination/SKILL.md) | Drafts a nomination for IEEE, AGU, AAAS or APS Fellow, or a letter to another society, from a colleague's papers, with the society's own rules and the 2027 deadline | "Help me nominate a colleague for IEEE Fellow" |
+| [expert-witness-vetting](skills/expert-witness-vetting/SKILL.md) | Audits a scientific or medical expert witness for Daubert / Rule 702, FRCP 26 10-year publications, retractions, USPTO patent citations, and co-author overlap | "Vet ORCID 0000-0002-1864-3851 as a scientific expert witness and check co-author overlap with Drew Weissman" |
 
 ## Install
 
