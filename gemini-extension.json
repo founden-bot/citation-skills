@@ -1,6 +1,6 @@
 {
   "name": "citation-skills",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Free citation and expert-witness checks without a key: FWCI and h-index against the field, invented and retracted references, Daubert/Rule 702 expert-witness publication & co-author vetting, citation evidence for EB-1A/NIW petitions, and Fellow nominations",
   "mcpServers": {
     "frontier": {
