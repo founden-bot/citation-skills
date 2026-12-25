@@ -1,8 +1,17 @@
 {
   "name": "frontier",
-  "owner": { "name": "Frontier", "email": "hello@frontierresearch.co" },
-  "metadata": { "description": "Citation skills for researchers" },
+  "owner": {
+    "name": "Frontier",
+    "email": "hello@frontierresearch.co"
+  },
+  "metadata": {
+    "description": "Citation, reference, and expert-witness verification skills from open scholarly data"
+  },
   "plugins": [
-    { "name": "citation-skills", "source": "./", "description": "Citation impact, reference checking, citation evidence for EB-1A and NIW petitions, and Fellow nominations (IEEE, AGU, AAAS, APS), from open data" }
+    {
+      "name": "citation-skills",
+      "source": "./",
+      "description": "Citation impact, reference checking, expert-witness Daubert/Rule 702 vetting, citation evidence for EB-1A and NIW petitions, and Fellow nominations (IEEE, AGU, AAAS, APS), from open data"
+    }
   ]
 }
