@@ -1,0 +1,201 @@
+sample,bibtex_key,label,hallucination_type,frontier,frontier_answer
+1,bddc4cecb930,HALLUCINATED,swapped_authors,not_flagged,ok
+1,a7f3e683c9da,VALID,,not_flagged,"ok, fields added"
+1,a388839a9235,VALID,,not_flagged,published since
+1,b3699cb42c69,HALLUCINATED,merged_citation,flagged,detail differs
+1,b90a5e9e0f25,HALLUCINATED,preprint_as_published,flagged,another venue on record
+1,f81aa3e8dc75,HALLUCINATED,partial_author_list,flagged,detail differs
+1,dcf07e728fae,HALLUCINATED,plausible_fabrication,flagged,not found
+1,becf87758ada,VALID,,not_flagged,"ok, fields added"
+1,f90eb627135a,HALLUCINATED,nonexistent_venue,flagged,another venue on record
+1,c45841f3ab47,HALLUCINATED,plausible_fabrication,flagged,not found
+1,a87b65593319,VALID,,not_flagged,ok
+1,e729d705557a,HALLUCINATED,nonexistent_venue,flagged,detail differs
+1,ef9860174d4a,HALLUCINATED,plausible_fabrication,flagged,not found
+1,cbcda03558c2,HALLUCINATED,plausible_fabrication,flagged,not found
+1,a80e0803bdbf,HALLUCINATED,future_date,flagged,detail differs
+1,b56e2086eb1f,VALID,,not_flagged,ok
+1,cf1c4ecce16a,HALLUCINATED,hybrid_fabrication,flagged,not found
+1,d48fde72d50b,VALID,,not_flagged,"ok, fields added"
+1,b30d3ae98ca4,VALID,,not_flagged,"ok, fields added"
+1,dd065c07bff2,VALID,,not_flagged,"ok, fields added"
+1,e7d76b4969d4,VALID,,not_flagged,"ok, fields added"
+1,fb30a3f7df6b,HALLUCINATED,merged_citation,flagged,detail differs
+1,d85227857767,HALLUCINATED,plausible_fabrication,flagged,not found
+1,f572cf95732d,VALID,,not_flagged,"ok, fields added"
+1,b39fdcd71f63,VALID,,not_flagged,"ok, fields added"
+1,e7bdea92dcf1,HALLUCINATED,swapped_authors,flagged,detail differs
+1,d737dfd36406,VALID,,not_flagged,"ok, fields added"
+1,b8121d72a603,HALLUCINATED,hybrid_fabrication,flagged,not found
+1,cc3e3f61f696,VALID,,not_flagged,"ok, fields added"
+1,d300f360fe60,HALLUCINATED,future_date,flagged,detail differs
+1,f8d61ced2fd6,HALLUCINATED,partial_author_list,flagged,detail differs
+1,bbe4655fda03,HALLUCINATED,placeholder_authors,not_flagged,ok
+1,f148cd50c3dd,HALLUCINATED,swapped_authors,not_flagged,ok
+1,c667b396b378,VALID,,not_flagged,"ok, fields added"
+1,fab3ca3f293e,HALLUCINATED,placeholder_authors,not_flagged,ok
+1,aa1b17302fea,VALID,,not_flagged,"ok, fields added"
+1,d2fa34786f8c,VALID,,not_flagged,"ok, fields added"
+1,d1b7c1c00ee8,HALLUCINATED,arxiv_version_mismatch,flagged,another venue on record
+1,ee7414a2d305,HALLUCINATED,plausible_fabrication,flagged,not found
+1,760ad0bc9e7a,HALLUCINATED,nonexistent_venue,not_flagged,ok
+1,b25f75356138,HALLUCINATED,chimeric_title,flagged,not found
+1,c94919343e03,HALLUCINATED,arxiv_version_mismatch,flagged,another venue on record
+1,ee52141bec68,VALID,,not_flagged,ok
+1,fe35221fc7a4,HALLUCINATED,wrong_venue,flagged,another venue on record
+1,f1287b6387ee,HALLUCINATED,wrong_venue,flagged,another venue on record
+1,bc775431363c,HALLUCINATED,plausible_fabrication,flagged,not found
+1,f4943ec62869,VALID,,not_flagged,ok
+1,ff327ea439a9,HALLUCINATED,swapped_authors,not_flagged,ok
+1,ba6f8800e25a,VALID,,not_flagged,ok
+1,fd9ce387a764,VALID,,not_flagged,"ok, fields added"
+1,be4b100b52ba,VALID,,not_flagged,"ok, fields added"
+1,a8b13091d8cc,HALLUCINATED,chimeric_title,flagged,not found
+1,be4894c4f503,VALID,,not_flagged,"ok, fields added"
+1,b96a038383dc,HALLUCINATED,plausible_fabrication,flagged,not found
+1,e5aaea0199f1,HALLUCINATED,swapped_authors,not_flagged,ok
+1,ecfe37484c10,HALLUCINATED,nonexistent_venue,flagged,another venue on record
+1,c7b1aa3012d9,HALLUCINATED,merged_citation,not_flagged,ok
+1,baf673fd34a5,VALID,,not_flagged,"ok, fields added"
+1,e06c67e54439,VALID,,not_flagged,ok
+1,d8f58e8820c7,HALLUCINATED,hybrid_fabrication,flagged,not found
+1,cfa9d666b67a,VALID,,not_flagged,"ok, fields added"
+1,defbd4a6e018,HALLUCINATED,partial_author_list,flagged,detail differs
+1,ecea509e5720,HALLUCINATED,partial_author_list,flagged,detail differs
+1,59a91d89ebf6,HALLUCINATED,wrong_venue,not_flagged,ok
+1,9d76351928e0,HALLUCINATED,plausible_fabrication,flagged,not found
+1,ba120caedcc0,HALLUCINATED,swapped_authors,flagged,detail differs
+1,a614e06317d6,HALLUCINATED,near_miss_title,flagged,not found
+1,dad5020e72dc,HALLUCINATED,fabricated_doi,not_flagged,ok
+1,f324a547f55c,VALID,,not_flagged,ok
+1,e3cdefdb2dd4,VALID,,not_flagged,"ok, fields added"
+1,b009b5840a5c,HALLUCINATED,merged_citation,flagged,another venue on record
+1,e15958996e7a,VALID,,not_flagged,"ok, fields added"
+1,f7d4195df6c9,HALLUCINATED,fabricated_doi,not_flagged,ok
+1,abc941eda44f,HALLUCINATED,swapped_authors,not_flagged,ok
+1,e9ab56260956,HALLUCINATED,hybrid_fabrication,flagged,not found
+1,a7deb289af00,HALLUCINATED,near_miss_title,flagged,detail differs
+1,ef8ff967fa0a,VALID,,not_flagged,"ok, fields added"
+1,ce8504fbd0b8,HALLUCINATED,near_miss_title,flagged,detail differs
+1,a4672e210e04,VALID,,not_flagged,"ok, fields added"
+1,b1b6209cc66e,HALLUCINATED,near_miss_title,flagged,not found
+1,df376c85a6e0,HALLUCINATED,preprint_as_published,flagged,another venue on record
+1,c4fd3fc8c6dd,HALLUCINATED,hybrid_fabrication,flagged,not found
+1,abe80f1d129a,VALID,,not_flagged,ok
+1,ebccfa987f08,HALLUCINATED,hybrid_fabrication,flagged,not found
+1,eb148d071e66,VALID,,not_flagged,"ok, fields added"
+1,e2b097a7aedd,VALID,,not_flagged,"ok, fields added"
+1,d22d00d0106a,HALLUCINATED,nonexistent_venue,flagged,another venue on record
+1,a0bdd256f349,VALID,,not_flagged,"ok, fields added"
+1,c8c81839b147,HALLUCINATED,wrong_venue,flagged,another venue on record
+1,de35047ec5dd,HALLUCINATED,arxiv_version_mismatch,flagged,detail differs
+1,de494039dc80,HALLUCINATED,arxiv_version_mismatch,flagged,another venue on record
+1,fcbe1bcaaefb,VALID,,not_flagged,"ok, fields added"
+1,e58bddd73049,HALLUCINATED,near_miss_title,flagged,not found
+1,bc1f64228618,HALLUCINATED,plausible_fabrication,flagged,not found
+1,ac682a143b1d,HALLUCINATED,swapped_authors,flagged,not found
+1,be0d3cb9e12b,VALID,,not_flagged,"ok, fields added"
+1,cbb8d9cdf512,HALLUCINATED,swapped_authors,not_flagged,ok
+1,f3dc3c4e75d3,HALLUCINATED,swapped_authors,not_flagged,ok
+1,fe3a5cbb503f,VALID,,not_flagged,"ok, fields added"
+1,ee1994fd0932,HALLUCINATED,plausible_fabrication,flagged,not found
+2,bc4b758389f2,VALID,,not_flagged,"ok, fields added"
+2,bcbeb905be8d,HALLUCINATED,wrong_venue,flagged,another venue on record
+2,c4dc5a292f53,HALLUCINATED,plausible_fabrication,flagged,not found
+2,fe58db6e7124,HALLUCINATED,near_miss_title,not_flagged,"ok, fields added"
+2,b9cf351a0705,HALLUCINATED,fabricated_doi,flagged,detail differs
+2,b92406286e5c,VALID,,not_flagged,"ok, fields added"
+2,cc479d014ba7,VALID,,not_flagged,ok
+2,c6623dc4b7ca,VALID,,not_flagged,ok
+2,0aa27bba8814,HALLUCINATED,nonexistent_venue,not_flagged,ok
+2,eb20b67e3f3c,VALID,,not_flagged,"ok, fields added"
+2,a5e495a6d13e,HALLUCINATED,fabricated_doi,flagged,detail differs
+2,bbd9e81ae791,VALID,,not_flagged,ok
+2,be8aaab52a22,VALID,,not_flagged,"ok, fields added"
+2,a1d13b0fe214,VALID,,not_flagged,"ok, fields added"
+2,d68d35055930,VALID,,not_flagged,"ok, fields added"
+2,a8c9398a42fc,HALLUCINATED,nonexistent_venue,flagged,another venue on record
+2,c96e25dd2048,VALID,,not_flagged,"ok, fields added"
+2,b3140db37579,HALLUCINATED,wrong_venue,flagged,another venue on record
+2,b33e1453661c,VALID,,not_flagged,"ok, fields added"
+2,ce2d5f19ff45,HALLUCINATED,plausible_fabrication,flagged,not found
+2,ed2c06f84519,HALLUCINATED,arxiv_version_mismatch,flagged,another venue on record
+2,fadee14255aa,HALLUCINATED,chimeric_title,flagged,not found
+2,a533aec5c94c,HALLUCINATED,chimeric_title,flagged,not found
+2,e4c18d45f79a,HALLUCINATED,near_miss_title,not_flagged,check by hand
+2,eee71d0d7027,HALLUCINATED,partial_author_list,flagged,detail differs
+2,cea852a48efe,HALLUCINATED,fabricated_doi,flagged,detail differs
+2,adcd7a721186,VALID,,not_flagged,"ok, fields added"
+2,dcd757d3958f,VALID,,not_flagged,ok
+2,c57300704301,HALLUCINATED,fabricated_doi,flagged,detail differs
+2,b6e1399f03b8,HALLUCINATED,fabricated_doi,flagged,detail differs
+2,d5c488c69eba,HALLUCINATED,preprint_as_published,flagged,another venue on record
+2,eb48886dfab0,HALLUCINATED,future_date,flagged,detail differs
+2,a482012730fe,HALLUCINATED,swapped_authors,flagged,detail differs
+2,e02f60d1fcfb,VALID,,not_flagged,"ok, fields added"
+2,e4689eae6f20,VALID,,not_flagged,"ok, fields added"
+2,ca0911e4438a,HALLUCINATED,swapped_authors,flagged,detail differs
+2,cea36cda1d80,VALID,,not_flagged,"ok, fields added"
+2,f1b19ef0ab48,VALID,,not_flagged,"ok, fields added"
+2,fae2bb38f5eb,HALLUCINATED,arxiv_version_mismatch,flagged,another venue on record
+2,4276f1bf7383,HALLUCINATED,plausible_fabrication,flagged,not found
+2,dae94ac1c507,HALLUCINATED,nonexistent_venue,not_flagged,ok
+2,dad345abb109,VALID,,not_flagged,"ok, fields added"
+2,aeb36cffe99f,HALLUCINATED,arxiv_version_mismatch,flagged,detail differs
+2,dfa5d687b13f,VALID,,not_flagged,ok
+2,f1f26efb316a,HALLUCINATED,swapped_authors,flagged,detail differs
+2,f4fd7904938f,HALLUCINATED,swapped_authors,flagged,detail differs
+2,ec6617de62a6,HALLUCINATED,near_miss_title,flagged,not found
+2,d18ee16e0ae6,HALLUCINATED,near_miss_title,flagged,detail differs
+2,b848d1b847a4,HALLUCINATED,arxiv_version_mismatch,flagged,another venue on record
+2,b0937ead4f89,VALID,,not_flagged,"ok, fields added"
+2,e0a890b8faa2,VALID,,not_flagged,"ok, fields added"
+2,e6f7e591e1ee,VALID,,not_flagged,"ok, fields added"
+2,c513face9404,HALLUCINATED,fabricated_doi,flagged,detail differs
+2,c9caadde0b16,HALLUCINATED,wrong_venue,flagged,another venue on record
+2,c2d2ca60c50b,HALLUCINATED,merged_citation,flagged,not found
+2,a132a5fe8cac,HALLUCINATED,nonexistent_venue,flagged,detail differs
+2,ab0058825c62,VALID,,not_flagged,"ok, fields added"
+2,a86b4398251f,VALID,,not_flagged,ok
+2,de2406e43e94,VALID,,not_flagged,ok
+2,b3a18dc442ea,VALID,,not_flagged,"ok, fields added"
+2,e7076d7205e0,VALID,,not_flagged,"ok, fields added"
+2,c4707c643657,VALID,,not_flagged,"ok, fields added"
+2,ae3f9b4d3927,HALLUCINATED,plausible_fabrication,flagged,not found
+2,ef261ea9ceab,HALLUCINATED,plausible_fabrication,flagged,not found
+2,d2b6bc5020d0,VALID,,not_flagged,"ok, fields added"
+2,f8cdaa8f15f3,VALID,,not_flagged,"ok, fields added"
+2,d2631192642b,VALID,,not_flagged,"ok, fields added"
+2,e7e5083fa94f,HALLUCINATED,wrong_venue,flagged,another venue on record
+2,e4ab84d0a880,VALID,,not_flagged,"ok, fields added"
+2,ec868a1f2815,HALLUCINATED,arxiv_version_mismatch,flagged,detail differs
+2,ba62566e0a48,HALLUCINATED,arxiv_version_mismatch,flagged,detail differs
+2,f2d16fb6b7cd,VALID,,not_flagged,ok
+2,bfac92ad572a,VALID,,not_flagged,"ok, fields added"
+2,dac4cfcdf7a8,HALLUCINATED,preprint_as_published,flagged,another venue on record
+2,fea1bb8127f5,VALID,,not_flagged,"ok, fields added"
+2,db83aafc692e,VALID,,not_flagged,"ok, fields added"
+2,e9aae99a38e0,HALLUCINATED,partial_author_list,flagged,detail differs
+2,e024751509c8,HALLUCINATED,plausible_fabrication,flagged,not found
+2,72f55675658a,HALLUCINATED,nonexistent_venue,flagged,another venue on record
+2,ff39455dce09,HALLUCINATED,chimeric_title,flagged,not found
+2,d389b4a0dad4,HALLUCINATED,nonexistent_venue,flagged,another venue on record
+2,e661e56130e5,VALID,,not_flagged,"ok, fields added"
+2,ff2c542322b2,HALLUCINATED,hybrid_fabrication,flagged,not found
+2,b31a092574fb,HALLUCINATED,swapped_authors,flagged,detail differs
+2,ebeefa5dcc58,VALID,,not_flagged,"ok, fields added"
+2,bf3addc43203,VALID,,not_flagged,"ok, fields added"
+2,feea45b2be64,HALLUCINATED,partial_author_list,flagged,detail differs
+2,a516eefcdcd5,VALID,,not_flagged,"ok, fields added"
+2,c62f826741b3,VALID,,not_flagged,"ok, fields added"
+2,f3c89c7a1edc,HALLUCINATED,plausible_fabrication,flagged,not found
+2,f91f7993fd57,HALLUCINATED,nonexistent_venue,flagged,another venue on record
+2,d166efd6c04c,HALLUCINATED,placeholder_authors,flagged,detail differs
+2,f921019497f2,VALID,,not_flagged,"ok, fields added"
+2,acf83211d8f5,VALID,,not_flagged,"ok, fields added"
+2,d52d20813262,VALID,,not_flagged,"ok, fields added"
+2,f653ecb6f025,VALID,,not_flagged,"ok, fields added"
+2,f5723163ad30,VALID,,not_flagged,"ok, fields added"
+2,f12e9c94801f,HALLUCINATED,partial_author_list,flagged,detail differs
+2,bede66b31284,HALLUCINATED,merged_citation,flagged,detail differs
+2,cfc473425d94,HALLUCINATED,swapped_authors,flagged,not found
