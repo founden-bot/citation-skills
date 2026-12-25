@@ -1,0 +1,8 @@
+{
+  "name": "frontier",
+  "owner": { "name": "Frontier", "email": "hello@frontierresearch.co" },
+  "metadata": { "description": "Citation skills for researchers" },
+  "plugins": [
+    { "name": "citation-skills", "source": "./", "description": "Citation impact, reference checking, and citation evidence for EB-1A and NIW petitions, from open data" }
+  ]
+}
