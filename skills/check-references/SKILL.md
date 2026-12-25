@@ -1,6 +1,6 @@
 ---
 name: check-references
-description: Checks that every reference in a list exists and is right. Finds references a language model invented, wrong authors, titles, years, journals and DOIs, retracted or corrected papers, and preprints that have since been published. Use before a manuscript, thesis, grant proposal, report or literature review goes out, whenever you wrote or suggested citations yourself, and when someone asks whether a reference is real or retracted.
+description: Checks that every reference in a list or a .bib file exists and is right. Finds references a language model invented, wrong authors, titles, years, journals and DOIs, retracted or corrected papers, and preprints that have since been published. Use before a manuscript, a conference paper, thesis, grant proposal, report or literature review goes out, whenever you wrote or suggested citations yourself, and when someone asks whether a reference is real or retracted.
 license: MIT
 ---
 
@@ -26,6 +26,20 @@ Each reference is looked up in OpenAlex, Crossref (which carries the Retraction 
 - **Retracted.** Tell the person first, before anything else. A retracted paper may be cited only as a retracted paper, with the notice.
 - **Published since.** Offer the journal version in place of the preprint. Check that the passage relied on is still in it.
 - **In order.** The reference exists and its details agree. That does not mean it supports the sentence it stands behind. For that, read the paper.
+
+## A .bib file
+
+Pass the file as it is (`references=@refs.bib`, 50 entries a call) and correct the entries in place:
+
+- Keep every citation key. The `\cite` commands in the paper point at them.
+- Change only the fields the record contradicts, and leave the author's own notes, macros and capital braces alone.
+- Never fill an entry that was not found with a similar paper. Leave it, and say so.
+- Conferences print two editions of the same paper with different page numbers (the organiser's and the publisher's). Different pages alone are not an error.
+- An author arXiv's list does not name can still stand on the paper's first page. Open the paper before you call a name wrong.
+
+Several conferences turn a paper away over references that do not exist, so run this before the deadline and not after it.
+
+As a web page, with nothing to install: [frontierresearch.co/check/bibtex](https://frontierresearch.co/check/bibtex?utm_source=citation-skills) checks up to 100 entries free, and returns a corrected .bib of up to 500 entries for $9.
 
 ## Reporting
 
