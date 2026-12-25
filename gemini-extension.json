@@ -1,0 +1,8 @@
+{
+  "name": "citation-skills",
+  "version": "1.0.0",
+  "description": "Free citation checks without a key: FWCI and h-index against the field, invented and retracted references, and citation evidence for EB-1A and NIW petitions",
+  "mcpServers": {
+    "frontier": { "httpUrl": "https://frontierresearch.co/api/mcp" }
+  }
+}

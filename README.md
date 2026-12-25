@@ -1,4 +1,4 @@
-# Citation skills for Claude, Codex and other agents
+# Citation skills for Claude, Codex, Gemini and other agents
 
 Three skills that look citation figures up instead of guessing them. They read open data (OpenAlex, Crossref with Retraction Watch, Europe PMC, DataCite, Open Library, Semantic Scholar) through [Frontier's](https://frontierresearch.co) free tools. No key, no account.
 
@@ -21,6 +21,12 @@ Claude Code, with the tools connected as an MCP server:
 ```
 /plugin marketplace add founden-bot/citation-skills
 /plugin install citation-skills@frontier
+```
+
+Gemini CLI, with the tools connected the same way:
+
+```bash
+gemini extensions install https://github.com/founden-bot/citation-skills
 ```
 
 By hand: copy a folder from [skills](skills) into `~/.claude/skills`, `~/.codex/skills`, or wherever your agent keeps them.
