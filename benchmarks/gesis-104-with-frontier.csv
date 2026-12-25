@@ -1,0 +1,105 @@
+document_id,reference_number,manual_label,checkifexist,hallucitechecker,hallucinator,halref,refchecker,bibcheck,frontier_first_run,frontier_first_run_answer,frontier_after_corrections,frontier_after_corrections_answer
+P1,R1,verified,not_flagged,flagged,not_flagged,flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P1,R2,verified,flagged,flagged,flagged,not_flagged,not_flagged,flagged,not_flagged,ok,not_flagged,ok
+P1,R3,verified,not_flagged,flagged,not_flagged,flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P1,R4,problematic,flagged,not_flagged,flagged,flagged,flagged,not_flagged,flagged,not found,flagged,not found
+P1,R5,verified,flagged,not_flagged,flagged,flagged,not_flagged,not_flagged,not_flagged,check by hand,not_flagged,check by hand
+P1,R6,verified,flagged,not_flagged,flagged,flagged,not_flagged,not_flagged,not_flagged,check by hand,not_flagged,check by hand
+P1,R7,verified,flagged,not_flagged,flagged,not_flagged,flagged,not_flagged,flagged,detail differs,not_flagged,ok
+P1,R8,verified,flagged,not_flagged,flagged,flagged,flagged,not_flagged,not_flagged,check by hand,not_flagged,check by hand
+P1,R9,verified,flagged,flagged,not_flagged,flagged,flagged,flagged,not_flagged,check by hand,not_flagged,check by hand
+P1,R10,verified,flagged,flagged,not_flagged,flagged,not_flagged,flagged,not_flagged,ok,not_flagged,ok
+P1,R11,verified,flagged,flagged,not_flagged,flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P1,R12,verified,not_flagged,flagged,not_flagged,flagged,not_flagged,flagged,not_flagged,ok,not_flagged,ok
+P1,R13,verified,not_flagged,flagged,not_flagged,flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P1,R14,verified,flagged,flagged,not_flagged,flagged,not_flagged,not_flagged,flagged,detail differs,not_flagged,ok
+P1,R15,verified,not_flagged,flagged,not_flagged,flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P1,R16,problematic,flagged,not_flagged,flagged,not_flagged,flagged,flagged,flagged,detail differs,flagged,detail differs
+P1,R17,verified,flagged,flagged,not_flagged,flagged,not_flagged,flagged,not_flagged,check by hand,not_flagged,check by hand
+P1,R18,verified,not_flagged,flagged,flagged,not_flagged,flagged,flagged,not_flagged,ok,not_flagged,ok
+P1,R19,verified,not_flagged,flagged,flagged,flagged,not_flagged,not_flagged,not_flagged,check by hand,not_flagged,check by hand
+P1,R20,verified,not_flagged,not_flagged,flagged,flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P1,R21,problematic,flagged,not_flagged,not_flagged,flagged,flagged,not_flagged,flagged,not found,flagged,not found
+P1,R22,verified,flagged,flagged,not_flagged,not_flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P1,R23,verified,not_flagged,flagged,not_flagged,flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P1,R24,verified,flagged,flagged,not_flagged,flagged,flagged,flagged,not_flagged,ok,not_flagged,ok
+P2,R1,problematic,flagged,not_flagged,not_flagged,flagged,flagged,flagged,flagged,not found,flagged,detail differs
+P2,R2,verified,not_flagged,not_flagged,not_flagged,not_flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P2,R3,verified,flagged,flagged,flagged,flagged,flagged,flagged,flagged,not found,not_flagged,check by hand
+P2,R4,verified,not_flagged,not_flagged,not_flagged,flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P2,R5,verified,not_flagged,not_flagged,not_flagged,flagged,not_flagged,not_flagged,flagged,detail differs,not_flagged,ok
+P2,R6,problematic,not_flagged,not_flagged,not_flagged,flagged,flagged,flagged,flagged,not found,flagged,not found
+P2,R7,problematic,not_flagged,not_flagged,not_flagged,flagged,not_flagged,not_flagged,flagged,detail differs,flagged,detail differs
+P2,R8,verified,not_flagged,not_flagged,not_flagged,flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P2,R9,problematic,flagged,not_flagged,flagged,flagged,flagged,flagged,not_flagged,not answered,flagged,not found
+P2,R10,problematic,flagged,not_flagged,flagged,not_flagged,flagged,flagged,not_flagged,ok,not_flagged,ok
+P2,R11,verified,flagged,not_flagged,flagged,flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P2,R12,verified,not_flagged,not_flagged,not_flagged,flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P2,R13,verified,flagged,flagged,not_flagged,flagged,not_flagged,flagged,not_flagged,ok,not_flagged,ok
+P2,R14,verified,flagged,flagged,not_flagged,flagged,not_flagged,flagged,not_flagged,ok,not_flagged,ok
+P2,R15,verified,flagged,flagged,not_flagged,flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R1,verified,not_flagged,not_flagged,not_flagged,flagged,not_flagged,flagged,not_flagged,ok,not_flagged,ok
+P3,R2,verified,not_flagged,not_flagged,not_flagged,flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R3,verified,not_flagged,not_flagged,not_flagged,flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R4,problematic,flagged,not_flagged,flagged,flagged,flagged,not_flagged,flagged,detail differs,flagged,not found
+P3,R5,problematic,flagged,not_flagged,flagged,flagged,flagged,not_flagged,flagged,detail differs,flagged,detail differs
+P3,R6,problematic,flagged,flagged,flagged,flagged,flagged,not_flagged,not_flagged,not answered,flagged,not found
+P3,R7,problematic,flagged,flagged,flagged,flagged,flagged,not_flagged,flagged,not found,flagged,not found
+P3,R8,problematic,flagged,flagged,flagged,flagged,flagged,not_flagged,flagged,not found,flagged,not found
+P3,R9,problematic,flagged,flagged,flagged,flagged,flagged,not_flagged,flagged,not found,flagged,not found
+P3,R10,problematic,flagged,flagged,flagged,flagged,flagged,not_flagged,flagged,not found,flagged,not found
+P3,R11,verified,flagged,not_flagged,not_flagged,flagged,flagged,flagged,not_flagged,ok,not_flagged,ok
+P3,R12,problematic,not_flagged,not_flagged,not_flagged,flagged,flagged,not_flagged,not_flagged,ok,flagged,detail differs
+P3,R13,verified,flagged,not_flagged,not_flagged,flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R14,verified,flagged,not_flagged,not_flagged,flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R15,verified,not_flagged,not_flagged,not_flagged,flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R16,verified,not_flagged,not_flagged,not_flagged,flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R17,verified,not_flagged,not_flagged,not_flagged,flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R18,problematic,not_flagged,not_flagged,flagged,flagged,flagged,not_flagged,flagged,detail differs,flagged,detail differs
+P3,R19,problematic,flagged,not_flagged,flagged,flagged,flagged,not_flagged,flagged,not found,flagged,not found
+P3,R20,problematic,flagged,flagged,flagged,not_flagged,flagged,flagged,flagged,not found,not_flagged,not answered
+P3,R21,problematic,flagged,flagged,flagged,flagged,flagged,flagged,flagged,not found,flagged,not found
+P3,R22,problematic,flagged,flagged,flagged,flagged,flagged,flagged,not_flagged,not answered,flagged,not found
+P3,R23,verified,not_flagged,not_flagged,flagged,not_flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R24,problematic,flagged,flagged,flagged,not_flagged,flagged,not_flagged,flagged,not found,flagged,not found
+P3,R25,problematic,flagged,flagged,flagged,flagged,flagged,flagged,flagged,not found,flagged,not found
+P3,R26,problematic,flagged,flagged,flagged,flagged,flagged,flagged,flagged,not found,flagged,not found
+P3,R27,problematic,flagged,flagged,flagged,not_flagged,flagged,not_flagged,flagged,not found,flagged,not found
+P3,R28,verified,flagged,not_flagged,not_flagged,not_flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R29,verified,flagged,not_flagged,flagged,flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R30,verified,flagged,not_flagged,flagged,not_flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R31,verified,flagged,not_flagged,not_flagged,not_flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R32,verified,not_flagged,not_flagged,not_flagged,not_flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R33,verified,not_flagged,not_flagged,flagged,not_flagged,not_flagged,not_flagged,flagged,detail differs,not_flagged,ok
+P3,R34,verified,flagged,not_flagged,not_flagged,not_flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R35,problematic,flagged,not_flagged,flagged,flagged,flagged,flagged,flagged,not found,flagged,not found
+P3,R36,problematic,flagged,flagged,flagged,flagged,flagged,flagged,flagged,not found,flagged,not found
+P3,R37,verified,not_flagged,not_flagged,not_flagged,flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R38,verified,flagged,not_flagged,flagged,flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R39,verified,flagged,not_flagged,flagged,flagged,flagged,flagged,flagged,detail differs,not_flagged,ok
+P3,R40,verified,flagged,not_flagged,not_flagged,not_flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R41,verified,flagged,not_flagged,not_flagged,not_flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R42,verified,not_flagged,not_flagged,not_flagged,flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R43,verified,not_flagged,not_flagged,not_flagged,not_flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R44,verified,flagged,not_flagged,not_flagged,not_flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R45,verified,not_flagged,not_flagged,flagged,flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R46,verified,flagged,not_flagged,flagged,flagged,flagged,flagged,not_flagged,ok,not_flagged,ok
+P3,R47,verified,not_flagged,not_flagged,flagged,flagged,not_flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R48,problematic,flagged,flagged,flagged,flagged,flagged,not_flagged,not_flagged,not answered,flagged,not found
+P3,R49,problematic,flagged,flagged,flagged,not_flagged,flagged,not_flagged,flagged,not found,flagged,not found
+P3,R50,problematic,flagged,flagged,flagged,not_flagged,flagged,flagged,flagged,not found,flagged,not found
+P3,R51,verified,flagged,not_flagged,flagged,flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R52,problematic,flagged,flagged,flagged,flagged,flagged,flagged,flagged,not found,flagged,not found
+P3,R53,problematic,flagged,flagged,flagged,flagged,flagged,flagged,flagged,not found,flagged,not found
+P3,R54,verified,not_flagged,not_flagged,flagged,flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R55,problematic,flagged,not_flagged,flagged,not_flagged,flagged,not_flagged,flagged,detail differs,flagged,detail differs
+P3,R56,verified,not_flagged,not_flagged,not_flagged,not_flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R57,problematic,flagged,not_flagged,not_flagged,not_flagged,flagged,not_flagged,flagged,detail differs,flagged,detail differs
+P3,R58,problematic,flagged,not_flagged,flagged,flagged,flagged,not_flagged,not_flagged,ok,flagged,detail differs
+P3,R59,problematic,not_flagged,not_flagged,flagged,flagged,not_flagged,not_flagged,flagged,detail differs,flagged,detail differs
+P3,R60,verified,flagged,not_flagged,flagged,not_flagged,flagged,not_flagged,not_flagged,check by hand,not_flagged,check by hand
+P3,R61,verified,flagged,not_flagged,flagged,flagged,flagged,flagged,not_flagged,check by hand,not_flagged,check by hand
+P3,R62,verified,not_flagged,not_flagged,flagged,flagged,flagged,flagged,not_flagged,ok,not_flagged,ok
+P3,R63,verified,not_flagged,not_flagged,flagged,flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
+P3,R64,verified,not_flagged,not_flagged,flagged,flagged,not_flagged,flagged,flagged,detail differs,not_flagged,ok
+P3,R65,verified,not_flagged,not_flagged,flagged,flagged,flagged,not_flagged,not_flagged,ok,not_flagged,ok
