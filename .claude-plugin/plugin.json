@@ -1,11 +1,34 @@
 {
   "name": "citation-skills",
-  "version": "1.2.0",
-  "description": "Citation impact, reference checking, citation evidence for EB-1A and NIW petitions, and Fellow nominations (IEEE, AGU, AAAS, APS), from open data",
-  "author": { "name": "Frontier", "url": "https://frontierresearch.co" },
+  "version": "1.3.0",
+  "description": "Citation impact, reference checking, expert-witness Daubert/Rule 702 vetting, citation evidence for EB-1A and NIW petitions, and Fellow nominations (IEEE, AGU, AAAS, APS), from open data",
+  "author": {
+    "name": "Frontier",
+    "url": "https://frontierresearch.co"
+  },
   "homepage": "https://frontierresearch.co/assistants",
   "repository": "https://github.com/founden-bot/citation-skills",
   "license": "MIT",
-  "keywords": ["citations", "fwci", "h-index", "references", "bibtex", "retractions", "eb1a", "niw", "uscis", "ieee-fellow", "fellow-nomination"],
-  "mcpServers": { "frontier": { "type": "http", "url": "https://frontierresearch.co/api/mcp" } }
+  "keywords": [
+    "citations",
+    "fwci",
+    "h-index",
+    "references",
+    "bibtex",
+    "retractions",
+    "expert-witness",
+    "daubert",
+    "rule-702",
+    "eb1a",
+    "niw",
+    "uscis",
+    "ieee-fellow",
+    "fellow-nomination"
+  ],
+  "mcpServers": {
+    "frontier": {
+      "type": "http",
+      "url": "https://frontierresearch.co/api/mcp"
+    }
+  }
 }
