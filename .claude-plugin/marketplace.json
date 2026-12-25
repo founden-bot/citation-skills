@@ -3,6 +3,6 @@
   "owner": { "name": "Frontier", "email": "hello@frontierresearch.co" },
   "metadata": { "description": "Citation skills for researchers" },
   "plugins": [
-    { "name": "citation-skills", "source": "./", "description": "Citation impact, reference checking, and citation evidence for EB-1A and NIW petitions, from open data" }
+    { "name": "citation-skills", "source": "./", "description": "Citation impact, reference checking, citation evidence for EB-1A and NIW petitions, and Fellow nominations (IEEE, AGU, AAAS, APS), from open data" }
   ]
 }
