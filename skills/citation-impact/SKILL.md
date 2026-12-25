@@ -1,6 +1,6 @@
 ---
 name: citation-impact
-description: Measures how much a paper or a researcher is cited, compared with the field. Returns field-weighted citation impact (FWCI), citation percentile, h-index and its percentile among researchers with a similar number of papers, and citations without self-citations and co-authors. Use when someone asks whether a citation count, h-index or FWCI is good, wants the figures for a CV, grant, tenure or promotion file, or wants to compare papers of different fields or years.
+description: Looks up how a paper's or a researcher's citations compare with the field, instead of guessing. Use it before answering any question such as "is an h-index of 14 good", "is 200 citations a lot", "what is a good FWCI" or "how well cited is this paper", because the answer depends on the field, the year and the number of papers. Returns the h-index percentile among similar researchers, field-weighted citation impact (FWCI), citation percentile, and citations without self-citations and co-authors. Also for the figures in a CV, grant, tenure or promotion file.
 license: MIT
 ---
 
