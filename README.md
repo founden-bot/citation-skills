@@ -1,9 +1,10 @@
 # Citation skills for Claude, Codex, Gemini and other agents
 
-Six skills that look citation figures up instead of guessing them. They read open data (OpenAlex, Crossref with Retraction Watch, Europe PMC, DataCite, Open Library, Semantic Scholar) through [Frontier's](https://frontierresearch.co) free tools. No key, no account.
+Seven skills that look citation figures up instead of guessing them. They read open data (OpenAlex, Crossref with Retraction Watch, Europe PMC, DataCite, Open Library, Semantic Scholar) through [Frontier's](https://frontierresearch.co) free tools. No key, no account.
 
 | Skill | What it does | Ask, for example |
 | --- | --- | --- |
+| [grant-readiness](skills/grant-readiness/SKILL.md) | Verifies independent citations, subfield percentiles, DORA-compliant metrics, retractions, and NSF COA collaborators for NIH, NSF, and ERC grants | "Verify my ORCID record and benchmark my citations for an NIH R01 / ERC Consolidator biosketch" |
 | [citation-impact](skills/citation-impact/SKILL.md) | Compares a paper or a record with its field: FWCI, citation percentile, h-index percentile, citations by strangers | "Is an h-index of 14 good in molecular biology ten years after a first paper?" |
 | [check-references](skills/check-references/SKILL.md) | Finds invented, wrong and retracted references in a list or a .bib file | "Check my references.bib before I submit" |
 | [eb1a-niw-citation-evidence](skills/eb1a-niw-citation-evidence/SKILL.md) | Citation evidence for a US EB-1A, EB-1B, NIW or O-1A petition, with the Policy Manual word for word and what the 997 appeal decisions of 2026 say | "Draft the original contributions part of my EB-1A letter" |
