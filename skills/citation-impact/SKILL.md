@@ -14,6 +14,8 @@ If the `frontier` MCP server is connected, call its tools directly. Otherwise us
 python3 scripts/frontier.py check_paper paper=10.1038/nature14539
 python3 scripts/frontier.py check_researcher researcher=0000-0002-1825-0097
 python3 scripts/frontier.py check_independent_citations researcher=0000-0002-1825-0097 purpose=career
+python3 scripts/frontier.py grant_visa_percentile_lookup discipline="Molecular Biology" career_stage_years=10 h_index=14
+python3 scripts/frontier.py paper_citation_benchmark field=medicine year=2022 citations=50
 python3 scripts/frontier.py check_citation_percentile field="Artificial Intelligence" hIndex=14 worksCount=35
 python3 scripts/frontier.py talent_visa_requirements country=united-kingdom researcher=0000-0002-1825-0097
 ```
@@ -24,7 +26,9 @@ python3 scripts/frontier.py talent_visa_requirements country=united-kingdom rese
 | --- | --- |
 | Is this paper well cited? | `check_paper` with a DOI, PubMed ID or title |
 | How strong is this record? | `check_researcher` with an ORCID iD. A name returns profiles to choose from: ask which is theirs before you go on |
-| Is an h-index of N good? | `check_citation_percentile` with the subfield, the h-index and the number of papers |
+| Is an h-index of N good? | `grant_visa_percentile_lookup` with the subfield, the years since the first paper (5, 10, 15, 20 or 30, take the nearest) and the h-index. It covers 249 subfields and gives a 95% interval. Ask for the year of the first paper if you do not have it |
+| Is an h-index of N good for this many papers? | `check_citation_percentile` with the subfield, the h-index and the number of papers |
+| Is N citations a lot for a paper of this field and year? | `paper_citation_benchmark` with the field, the year and the count |
 | How many citations come from strangers (for tenure, grant, UK Global Talent, or EB-1A)? | `check_independent_citations` with optional `purpose` (`career`, `grant`, `talent`, `petition`, `nomination`, `general`) |
 | What does the UK Global Talent Visa (Royal Society, RAEng, British Academy, Tech Nation) or another country ask? | `talent_visa_requirements` with `country` and optional `researcher` ORCID iD |
 | Several papers | One `check_paper` per DOI, then a table |
@@ -34,7 +38,8 @@ python3 scripts/frontier.py talent_visa_requirements country=united-kingdom rese
 - **FWCI** compares a paper with papers of the same field, year and type. 1.0 is the world average and 2.0 is twice as often.
 - **For a whole record, give the median FWCI beside the mean.** One famous paper lifts a mean.
 - **A paper younger than about two years** has too few citations for a stable FWCI. Say so instead of reading much into it.
-- **An h-index** grows with age and with the number of papers, so compare it only within a field and a similar output. Never compare it across fields.
+- **An h-index** grows with age and with the number of papers, so compare it only within a field and with people who started at the same time or wrote as many papers. Never compare it across fields.
+- **A percentile is a range.** About 200 people stand behind each mark of `grant_visa_percentile_lookup`, so give the interval with it, and do not call a researcher one point under the mark different from one just over it.
 - **Counts differ by source.** Google Scholar counts more document types and is usually higher than OpenAlex, Scopus or Web of Science. Never mix sources in one comparison, and name the source and the date beside every figure.
 
 ## Writing it up

@@ -1,15 +1,15 @@
 # Citation skills for Claude, Codex, Gemini and other agents
 
-Five skills that look citation and expert-witness figures up instead of guessing them. They read open data (OpenAlex, Crossref with Retraction Watch, Europe PMC, DataCite, Open Library, Semantic Scholar) through [Frontier's](https://frontierresearch.co) free tools. No key, no account.
+Six skills that look citation figures up instead of guessing them. They read open data (OpenAlex, Crossref with Retraction Watch, Europe PMC, DataCite, Open Library, Semantic Scholar) through [Frontier's](https://frontierresearch.co) free tools. No key, no account.
 
 | Skill | What it does | Ask, for example |
 | --- | --- | --- |
-| [citation-impact](skills/citation-impact/SKILL.md) | Compares a paper or a record with its field: FWCI, citation percentile, h-index percentile, citations by strangers | "Is an h-index of 14 good in machine learning?" |
+| [citation-impact](skills/citation-impact/SKILL.md) | Compares a paper or a record with its field: FWCI, citation percentile, h-index percentile, citations by strangers | "Is an h-index of 14 good in molecular biology ten years after a first paper?" |
 | [check-references](skills/check-references/SKILL.md) | Finds invented, wrong and retracted references in a list or a .bib file | "Check my references.bib before I submit" |
 | [eb1a-niw-citation-evidence](skills/eb1a-niw-citation-evidence/SKILL.md) | Citation evidence for a US EB-1A, EB-1B, NIW or O-1A petition, with the Policy Manual word for word and what the 997 appeal decisions of 2026 say | "Draft the original contributions part of my EB-1A letter" |
 | [fellow-nomination](skills/fellow-nomination/SKILL.md) | Drafts a nomination for IEEE, AGU, AAAS or APS Fellow, or a letter to another society, from a colleague's papers, with the society's own rules and the 2027 deadline | "Help me nominate a colleague for IEEE Fellow" |
 | [expert-witness-vetting](skills/expert-witness-vetting/SKILL.md) | Audits a scientific or medical expert witness for Daubert / Rule 702, FRCP 26 10-year publications, retractions, USPTO patent citations, and co-author overlap | "Vet ORCID 0000-0002-1864-3851 as a scientific expert witness and check co-author overlap with Drew Weissman" |
-- **`vc-kol-diligence`** : Audit scientific founders, PIs, KOLs, and SAB candidates for biotech/deep-tech VC diligence and pharma Medical Affairs (5-year velocity, senior/corresponding authorship, retractions, co-author exclusions, external US patent citations, and conflict-free reference calls via `vet_investigator_kol` and https://frontierresearch.co/diligence).
+| [vc-kol-diligence](skills/vc-kol-diligence/SKILL.md) | A scientific founder's or investigator's record for an investor or a company: recent papers, senior authorship, retractions, US patents that cite the work, co-author overlap | "What does this founder's publication record show?" |
 
 ## Install
 

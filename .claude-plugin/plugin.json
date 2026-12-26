@@ -1,7 +1,7 @@
 {
   "name": "citation-skills",
-  "version": "1.3.0",
-  "description": "Citation impact, reference checking, expert-witness Daubert/Rule 702 vetting, citation evidence for EB-1A and NIW petitions, and Fellow nominations (IEEE, AGU, AAAS, APS), from open data",
+  "version": "1.5.0",
+  "description": "How an h-index or a citation count compares with the field and career stage, reference and retraction checks, expert-witness records, citation evidence for EB-1A and NIW petitions, and Fellow nominations (IEEE, AGU, AAAS, APS), from open data",
   "author": {
     "name": "Frontier",
     "url": "https://frontierresearch.co"
