@@ -51,6 +51,18 @@ def value(raw):
     return raw
 
 
+def is_number(kind):
+    """Whether a tool takes a number here: a number, or one of a few fixed ones (5, 10, 15...)."""
+    choices = kind.get("anyOf") or kind.get("oneOf")
+    if choices:
+        return all(is_number(choice) for choice in choices)
+    if "const" in kind:
+        return isinstance(kind["const"], (int, float))
+    if "enum" in kind:
+        return all(isinstance(choice, (int, float)) for choice in kind["enum"])
+    return kind.get("type") in ("integer", "number")
+
+
 def main():
     args = sys.argv[1:]
     if not args or args[0] in ("-h", "--help"):
@@ -68,7 +80,7 @@ def main():
         key, sep, raw = pair.partition("=")
         if not sep or key not in kinds:
             sys.exit(f"{args[0]} takes: {', '.join(f'{k}=...' for k in kinds)}")
-        given[key] = int(raw) if kinds[key].get("type") == "integer" else value(raw)
+        given[key] = json.loads(raw) if is_number(kinds[key]) else value(raw)
     result = rpc("tools/call", {"name": args[0], "arguments": given})
     print("\n".join(part["text"] for part in result.get("content", []) if part.get("type") == "text"))
     if result.get("isError"):
