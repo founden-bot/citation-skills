@@ -1,6 +1,6 @@
 {
   "name": "citation-skills",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "description": "How an h-index or a citation count compares with the field and career stage, reference and retraction checks, expert-witness records, citation evidence for EB-1A and NIW petitions, and Fellow nominations (IEEE, AGU, AAAS, APS), from open data",
   "author": {
     "name": "Frontier",
@@ -23,7 +23,11 @@
     "niw",
     "uscis",
     "ieee-fellow",
-    "fellow-nomination"
+    "fellow-nomination",
+    "nih-grant",
+    "nsf-grant",
+    "erc-grant",
+    "grant-readiness"
   ],
   "mcpServers": {
     "frontier": {
