@@ -67,3 +67,11 @@ The names, ORCID iDs, DOIs and reference lists you ask about are sent to frontie
 The same checks as web pages: [a paper](https://frontierresearch.co/check?utm_source=citation-skills), [a researcher](https://frontierresearch.co/check/researcher?utm_source=citation-skills), [a reference list](https://frontierresearch.co/check/references?utm_source=citation-skills), [a .bib file](https://frontierresearch.co/check/bibtex?utm_source=citation-skills), [independent citations](https://frontierresearch.co/check/citations?utm_source=citation-skills), [a Fellow nomination](https://frontierresearch.co/fellow-nomination?utm_source=citation-skills). The table behind the h-index answers: [founden-bot/h-index-percentiles](https://github.com/founden-bot/h-index-percentiles). Letter templates for petitions: [founden-bot/eb1a-niw-petition-template](https://github.com/founden-bot/eb1a-niw-petition-template).
 
 Made by [Frontier](https://frontierresearch.co). [MIT](LICENSE). Found a mistake? Open an issue.
+
+## Open Primary-Source Datasets & Zero-Auth APIs (CC BY 4.0)
+
+- **Zero-Auth Percentile & Live ORCID Lookup API (JSON or `?format=md`):** `https://frontierresearch.co/api/percentile`
+- **Independent-Citation Error-Rate Audit & Verifiable Sample Dossier (Zenodo DOI):** https://doi.org/10.5281/zenodo.25649658 (9,129 judged citing papers, 0% false exclusions)
+- **133 Coded 2026 USCIS AAO Citation-Count Decisions (CSV / JSON):** `https://frontierresearch.co/data/uscis-aao-citation-decisions-2026.csv` | `.json` (Zenodo DOI https://doi.org/10.5281/zenodo.25618149)
+- **249-Subfield Career-Stage h-index Percentiles (Q1 2027 Grants & Visas):** https://frontierresearch.co/citation-percentiles-2027 (Zenodo DOI https://doi.org/10.5281/zenodo.25645435)
+- **Live Self-Serve Dossiers & Firm Packs ($49-$1,190/yr):** https://frontierresearch.co/eb1a-niw-citations/sample | https://frontierresearch.co/for-law-firms | https://frontierresearch.co/packs | https://frontierresearch.co/subscriptions
