@@ -1,7 +1,7 @@
 {
   "name": "citation-skills",
-  "version": "1.5.0",
-  "description": "Free citation checks without a key: FWCI, h-index against the field and career stage, invented and retracted references, expert-witness records, citation evidence for EB-1A and NIW petitions, and Fellow nominations",
+  "version": "1.6.0",
+  "description": "Free citation checks without a key: FWCI, h-index against field and career stage, NIH/NSF/ERC grant readiness, invented and retracted references, expert-witness records, VC/KOL diligence, EB-1A/NIW petitions, and Fellow nominations",
   "mcpServers": {
     "frontier": {
       "httpUrl": "https://frontierresearch.co/api/mcp"
