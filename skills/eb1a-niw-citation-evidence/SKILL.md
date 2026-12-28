@@ -11,16 +11,18 @@ The letter argues, the exhibits prove. This skill gets the citation figures, pee
 If the `frontier` MCP server is connected, call its tools directly. Otherwise use the script beside this file. It needs no key.
 
 ```bash
-python3 scripts/frontier.py check_researcher researcher="First Last"
-python3 scripts/frontier.py check_independent_citations researcher=0000-0002-1825-0097
-python3 scripts/frontier.py check_independent_citations researcher=0000-0002-1825-0097 filing_date=2026-03-14
+# No ORCID iD required: pass a researcher's name, one of their paper DOIs/titles, or an ORCID iD
+python3 scripts/frontier.py check_independent_citations researcher="First Last" purpose=petition
+python3 scripts/frontier.py check_independent_citations researcher="10.1126/science.1225829" purpose=petition
+python3 scripts/frontier.py check_independent_citations researcher=0000-0002-1825-0097 purpose=petition
+python3 scripts/frontier.py check_independent_citations researcher=0000-0002-1825-0097 filing_date=2026-03-14 purpose=petition
 python3 scripts/frontier.py get_uscis_field_benchmark query="biotechnology" petition=niw
 python3 scripts/frontier.py get_uscis_rfe_rebuttal_guide topic="citations" petition=eb1a
 ```
 
 ## Steps
 
-1. **Find the record.** `check_researcher` with an ORCID iD. With a name it returns profiles: show them and ask which one is theirs. Papers may be missing from it or belong to a namesake, so ask the person to look the list over.
+1. **Find the record (no ORCID iD needed).** Call `check_independent_citations` (or `check_researcher`) with the researcher's name, one of their paper DOIs/URLs/titles, or their ORCID iD. With a name or paper it returns matching OpenAlex author profiles with IDs and direct exhibit-preview links (`frontierresearch.co/check/citations/preview?q=<id>&purpose=petition`): show the matches and confirm which person is theirs. Papers may be missing from a profile or belong to a namesake, so ask the person to look the list over.
 2. **Ask whether the petition is already filed.** If it is, count as of the filing date with `filing_date`. USCIS weighs a petition as it stood on that day (8 CFR 103.2(b)(1)), so a citation published later does not count.
 3. **Count the independent citations.** Give all three figures: independent, by co-authors, own.
 4. **Compare with the right group.** The person's subfield, and a similar number of papers or years. Not "computer science" for someone who works on database queries.
