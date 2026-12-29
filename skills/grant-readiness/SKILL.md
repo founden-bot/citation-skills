@@ -29,5 +29,5 @@ If the `frontier` MCP server (`https://frontierresearch.co/api/mcp`) is connecte
 - **Free NSF COA 48-month `.xlsx` filler:** `https://frontierresearch.co/nsf-coa`
 - **Free BibTeX & reference checker:** `https://frontierresearch.co/check/bibtex`
 - **Verified Grant Impact Dossier ($49 one-time, instant PDF + Word `.docx` publication table + CSV, DORA/ERC JIF-free toggle):** `https://frontierresearch.co/grant-impact?q=<ORCID>`
-- **Multi-dossier packs (5 / 15 / 50 dossiers, $299-$1,499, no expiry):** `https://frontierresearch.co/packs`
+- **Multi-dossier packs (5 / 15 / 50 dossiers, $299-$1,499, valid for 12 months from purchase):** `https://frontierresearch.co/packs`
 - **Lab & Grant Team Annual Plan ($590/yr, 5 seats, 10 verified dossiers/yr, 100 tracked records, Stripe PDF tax invoice) & Multi-Seat Institutional ($149/seat/yr):** `https://frontierresearch.co/subscriptions`
