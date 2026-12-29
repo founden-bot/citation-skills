@@ -5,13 +5,13 @@
     "email": "hello@frontierresearch.co"
   },
   "metadata": {
-    "description": "Citation, reference, and expert-witness verification skills from open scholarly data"
+    "description": "Compare research papers for R&D and grant reviews. Check citations by field, references, retractions, expert and founder records, EB-1A and NIW evidence, and Fellow nominations using open data."
   },
   "plugins": [
     {
       "name": "citation-skills",
       "source": "./",
-      "description": "Citation impact, reference checking, expert-witness Daubert/Rule 702 vetting, citation evidence for EB-1A and NIW petitions, and Fellow nominations (IEEE, AGU, AAAS, APS), from open data"
+      "description": "Compare research papers for R&D and grant reviews. Check citations by field, references, retractions, expert and founder records, EB-1A and NIW evidence, and Fellow nominations using open data."
     }
   ]
 }

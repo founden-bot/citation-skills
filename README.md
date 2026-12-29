@@ -1,9 +1,10 @@
-# Citation skills for Claude, Codex, Gemini and other agents
+# Research and citation skills for Claude, Gemini, Perplexity and Codex
 
-Seven skills that look citation figures up instead of guessing them. They read open data (OpenAlex, Crossref with Retraction Watch, Europe PMC, DataCite, Open Library, Semantic Scholar) through [Frontier's](https://frontierresearch.co) free tools. No key, no account.
+Eight skills for comparing research papers and checking citation figures. They read open data (OpenAlex, Crossref with Retraction Watch, Europe PMC, DataCite, Open Library, Semantic Scholar) through [Frontier's](https://frontierresearch.co) free tools. No key, no account.
 
 | Skill | What it does | Ask, for example |
 | --- | --- | --- |
+| [technology-scouting](skills/technology-scouting/SKILL.md) | Compare papers for R&D or grant review by relevance, evidence and novelty | "Which graphene paper should I read first to understand plasmons in a bilayer?" |
 | [grant-readiness](skills/grant-readiness/SKILL.md) | Verifies independent citations, subfield percentiles, DORA-compliant metrics, retractions, and NSF COA collaborators for NIH, NSF, and ERC grants | "Verify my ORCID record and benchmark my citations for an NIH R01 / ERC Consolidator biosketch" |
 | [citation-impact](skills/citation-impact/SKILL.md) | Compares a paper or a record with its field: FWCI, citation percentile, h-index percentile, citations by strangers | "Is an h-index of 14 good in molecular biology ten years after a first paper?" |
 | [check-references](skills/check-references/SKILL.md) | Finds invented, wrong and retracted references in a list or a .bib file | "Check my references.bib before I submit" |
@@ -11,6 +12,18 @@ Seven skills that look citation figures up instead of guessing them. They read o
 | [fellow-nomination](skills/fellow-nomination/SKILL.md) | Drafts a nomination for IEEE, AGU, AAAS or APS Fellow, or a letter to another society, from a colleague's papers, with the society's own rules and the 2027 deadline | "Help me nominate a colleague for IEEE Fellow" |
 | [expert-witness-vetting](skills/expert-witness-vetting/SKILL.md) | Audits a scientific or medical expert witness for Daubert / Rule 702, FRCP 26 10-year publications, retractions, USPTO patent citations, and co-author overlap | "Vet ORCID 0000-0002-1864-3851 as a scientific expert witness and check co-author overlap with Drew Weissman" |
 | [vc-kol-diligence](skills/vc-kol-diligence/SKILL.md) | A scientific founder's or investigator's record for an investor or a company: recent papers, senior authorship, retractions, US patents that cite the work, co-author overlap | "What does this founder's publication record show?" |
+
+## Compare papers for a research decision
+
+Two graphene papers both scored 70. One led on evidence and the other on novelty. Which should you read for a grant proposal? Start with the question the paper can actually answer. [Read the worked example and reproduce all 839 comparisons](benchmarks/tied-papers/README.md).
+
+- **Claude**. Upload [technology-scouting.zip](https://github.com/founden-bot/citation-skills/raw/refs/heads/main/downloads/technology-scouting.zip) in Skills.
+- **Perplexity Computer**. Download [SKILL.md](https://github.com/founden-bot/citation-skills/raw/refs/heads/main/skills/technology-scouting/SKILL.md) and upload that file in Skills.
+- **Gemini CLI**. Install the extension below. The same skill is included.
+
+Try asking "Compare graphene papers from November and December 2026 for an R&D review. Which addresses bilayer plasmons? If I put evidence first, does my choice change? Show the DOIs." The skill uses a public field query or a supplied export and keeps the text of the proposal out of that query.
+
+[Browse a weekly physics brief](https://frontierresearch.co/teams/briefing/physics?utm_source=citation-skills&utm_medium=agent&utm_campaign=q1_scouting_skill) or [review a researcher's citations for a grant](https://frontierresearch.co/grant-impact?utm_source=citation-skills&utm_medium=agent&utm_campaign=q1_scouting_skill).
 
 ## Install
 

@@ -1,7 +1,7 @@
 {
   "name": "citation-skills",
-  "version": "1.6.0",
-  "description": "How an h-index or a citation count compares with the field and career stage, reference and retraction checks, expert-witness records, citation evidence for EB-1A and NIW petitions, and Fellow nominations (IEEE, AGU, AAAS, APS), from open data",
+  "version": "1.7.0",
+  "description": "Compare research papers for R&D and grant reviews. Check citations by field, references, retractions, expert and founder records, EB-1A and NIW evidence, and Fellow nominations using open data.",
   "author": {
     "name": "Frontier",
     "url": "https://frontierresearch.co"
@@ -27,7 +27,11 @@
     "nih-grant",
     "nsf-grant",
     "erc-grant",
-    "grant-readiness"
+    "grant-readiness",
+    "technology-scouting",
+    "research-evaluation",
+    "research-grants",
+    "literature-review"
   ],
   "mcpServers": {
     "frontier": {

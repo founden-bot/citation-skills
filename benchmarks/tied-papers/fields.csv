@@ -1,0 +1,12 @@
+field,papers,papers_in_pairs,papers_in_opposite_pairs,pairs,opposite,same,one_or_both_tied,same_month_pairs,same_month_opposite,opposite_5pt
+ai,32,27,15,22,11,5,6,10,5,3
+bio,142,137,108,483,236,166,81,169,89,95
+climate,26,19,12,14,7,5,2,5,3,1
+materials,25,19,10,27,16,6,5,11,3,7
+math,1,0,0,0,0,0,0,0,0,0
+neuro,47,40,26,58,19,17,22,21,8,3
+other,3,0,0,0,0,0,0,0,0,0
+physics,70,64,49,163,61,59,43,63,18,16
+quantum,42,35,19,50,13,15,22,25,7,2
+space,26,18,10,22,6,9,7,12,2,0
+all,414,359,249,839,369,282,188,316,135,127
