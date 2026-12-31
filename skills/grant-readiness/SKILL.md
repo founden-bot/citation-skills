@@ -23,6 +23,8 @@ If the `frontier` MCP server (`https://frontierresearch.co/api/mcp`) is connecte
 3. **Career-stage & subfield benchmarking:** `grant_visa_percentile_lookup` (249 subfields x 5/10/15/20/30 career-stage cohorts, Zenodo DOI `10.5281/zenodo.25645435`) and `paper_citation_benchmark` (26 fields / 117 subfields, Zenodo DOI `10.5281/zenodo.25646874`).
 4. **Reference & retraction hygiene:** `check_references` on the proposal bibliography to flag invented citations, wrong DOIs, published preprints, and Retraction Watch notices.
 
+5. **Combined proposal prior-work strength & independence audit:** `audit_proposal_prior_work` (pass `applicant` ORCID/name + newline-separated `cited_papers` DOIs/titles + `funder` = `nih` | `nsf` | `erc` | `fellowship` | `general`). Verifies the applicant's co-author-excluded independent citations AND screens up to 25 key cited papers in the proposal for FWCI, authorship independence from the applicant and their career co-author network, preprints, and Crossref retraction/concern/correction notices. Interactive audit & $49 panel dossier: `https://frontierresearch.co/check/proposal-prior-work`.
+
 ## Ready-to-use ecosystem tools & verified dossiers
 
 - **Live Overleaf / LaTeX grant biosketch line (`\cvgrantline{}`):** `https://frontierresearch.co/api/figure/<ORCID>.tex` or the `cvcitations` LaTeX package (`https://github.com/founden-bot/cvcitations`), refreshed weekly from OpenAlex.
