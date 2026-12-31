@@ -1,9 +1,10 @@
 # Research and citation skills for Claude, Gemini, Perplexity and Codex
 
-Nine skills for comparing research papers and checking citation figures. They read open data (OpenAlex, Crossref with Retraction Watch, Europe PMC, DataCite, Open Library, Semantic Scholar) through [Frontier's](https://frontierresearch.co) free tools. No key, no account.
+Twelve skills for comparing research papers and checking citation figures. They read open data (OpenAlex, Crossref with Retraction Watch, Europe PMC, DataCite, Open Library, Semantic Scholar) through [Frontier's](https://frontierresearch.co) free tools. No key, no account.
 
 | Skill | What it does | Ask, for example |
 | --- | --- | --- |
+| [patent-npl-diligence](skills/patent-npl-diligence/SKILL.md) | Audits non-patent literature (NPL) claims for independent replication vs. contradictions, USPTO PatentsView forward citations, and expert/inventor co-author overlap | "Has this breakthrough paper cited in a patent claim been independently replicated or contradicted, and which external US patents cite it?" |
 | [technology-scouting](skills/technology-scouting/SKILL.md) | Compare papers for R&D or grant review by relevance, evidence and novelty | "Which graphene paper should I read first to understand plasmons in a bilayer?" |
 | [grant-readiness](skills/grant-readiness/SKILL.md) | Verifies independent citations, subfield percentiles, DORA-compliant metrics, retractions, and NSF COA collaborators for NIH, NSF, and ERC grants | "Verify my ORCID record and benchmark my citations for an NIH R01 / ERC Consolidator biosketch" |
 | [software-citations](skills/software-citations/SKILL.md) | Separates citations of software releases (Zenodo, Bioconductor, CRAN, CITATION.cff) from related papers, deduplicates overlap, and separates documented use from citation-only records | "Separate citations of my Zenodo release from my JOSS paper and show which independent papers document actual use" |
