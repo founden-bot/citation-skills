@@ -94,3 +94,7 @@ Made by [Frontier](https://frontierresearch.co). [MIT](LICENSE). Found a mistake
 - **Live Self-Serve Dossiers & Firm Packs ($49-$1,190/yr):** https://frontierresearch.co/eb1a-niw-citations/sample | https://frontierresearch.co/for-law-firms | https://frontierresearch.co/packs | https://frontierresearch.co/subscriptions
 
 - Use `MCP30` for 30% off [Citation Evidence Report](https://frontierresearch.co/pro?promo=MCP30&item=report&via=citation-skills&utm_source=citation-skills&utm_medium=partner&utm_campaign=jan2027-partner-unlock#plans) ($49 to $34.30), [Complete Bundle](https://frontierresearch.co/pro?promo=MCP30&item=bundle&via=citation-skills&utm_source=citation-skills&utm_medium=partner&utm_campaign=jan2027-partner-unlock#plans) ($149 to $104.30), or [Frontier Pro Annual](https://frontierresearch.co/pro?promo=MCP30&item=annual&via=citation-skills&utm_source=citation-skills&utm_medium=partner&utm_campaign=jan2027-partner-unlock#plans) ($133 for the first year, then $190/year). Report credits are valid for 12 months.
+
+## Q1 2027 Biotech & Biomedicine Breakthrough Briefs
+
+- **`biotech-breakthrough-briefs`** (`skills/biotech-breakthrough-briefs/SKILL.md`): Pull live evidence-scored biotech, biomedicine & neuroscience breakthroughs (211+ bio, 84+ neuro), separate high-evidence early-citation biology from citation velocity, and audit claims or NIH R01 grant aims via Frontier MCP (`https://frontierresearch.co/api/mcp`) and Zenodo DOI `10.5281/zenodo.25887247`.
