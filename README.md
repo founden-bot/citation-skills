@@ -98,3 +98,7 @@ Made by [Frontier](https://frontierresearch.co). [MIT](LICENSE). Found a mistake
 ## Q1 2027 Biotech & Biomedicine Breakthrough Briefs
 
 - **`biotech-breakthrough-briefs`** (`skills/biotech-breakthrough-briefs/SKILL.md`): Pull live evidence-scored biotech, biomedicine & neuroscience breakthroughs (211+ bio, 84+ neuro), separate high-evidence early-citation biology from citation velocity, and audit claims or NIH R01 grant aims via Frontier MCP (`https://frontierresearch.co/api/mcp`) and Zenodo DOI `10.5281/zenodo.25887247`.
+
+## Worked Q1 2027 Audit Example
+
+- [Q1 2027 Biotech & AI-Biology Citation Independence Audit](https://github.com/founden-bot/frontierresearch-mcp/blob/main/worked-teardowns/q1-2027-biotech-grant-citation-audit.md) ([CSV](https://github.com/founden-bot/frontierresearch-mcp/blob/main/worked-teardowns/q1-2027-biotech-citation-independence.csv)): Reproducible OpenAlex + Frontier audit separating independent-lab citations from co-author and same-institution clusters across AlphaGenome (97.5% independent), Evo 2 (72.5%), AI Co-Scientist (79.5%), IQ-TREE 3 (95.0%), Hallmarks of Cancer 2026 (99.5%), and live Claim Diligence on `10.1126/scitranslmed.adx0302`.
